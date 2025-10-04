@@ -1,0 +1,365 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}CBlogs- Vitour - Travel & Tour Booking{% endblock %}
+
+{% block content %}
+
+<main id="main">
+
+    <section class="breadcumb-section">
+        <div class="tf-container">
+            <div class="row">
+                <div class="col-lg-12 center z-index1">
+                    <h1 class="title">Blog Page</h1>
+                    <ul class="breadcumb-list flex-five">
+                        <li><a href="{% url 'home' %}">Home</a></li>
+                        <li><span>Blog Page</span></li>
+                    </ul>
+                    <img class="bcrumb-ab" src="{% static 'assets/images/page/mask-bcrumb.png' %}" alt="">
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="our-blog pd-main">
+        <div class="tf-container">
+            <div class="row">
+                <div class="col-lg-8 col-12">
+                    <article class="side-blog mb-56px">
+                        <div class="blog-image">
+                            <div class="list-categories">
+                                <a href="#" class="new">24 Feb</a>
+                            </div>
+                            <a class="post-thumbnail" href="{% url 'blog-details' %}">
+                                <img src="{% static 'assets/images/blog/blog.jpg' %}" alt="Image blog">
+                            </a>
+
+                        </div>
+                        <div class="blog-content">
+                            <div class="top-detail-info">
+                                <ul class="flex-three">
+                                    <li>
+                                        <i class="icon-user"></i>
+                                        <a href="#">Mehedii .Ha</a>
+                                    </li>
+                                    <li>
+                                        <i class="icon-25"></i>
+                                        <span class="date">Coments (03)</span>
+                                    </li>
+                                    <li>
+                                        <i class="icon-24"></i>
+                                        <span class="date">3 min Read</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            <h3 class="entry-title">
+                                <a href="{% url 'blog-details' %}">The whimsically named Egg Canvas brainch
+                                </a>
+                            </h3>
+                            <p class="description">There are many variations of passages of Lorem Ipsum
+                                available, but majority have suffered
+                                teration in some form, by injected humour, or randomised words which don't
+                                look even slight
+                                believable. If you are going to use a passage of Lorem Ipsum.
+                            </p>
+                            <div class="button-main ">
+                                <a href="{% url 'blog-details' %}" class="button-link">Read More <i
+                                        class="icon-Arrow-11"></i></a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="side-blog mb-56px">
+                        <div class="blog-image">
+                            <div class="list-categories">
+                                <a href="#" class="new">24 Feb</a>
+                            </div>
+                            <a class="post-thumbnail" href="{% url 'blog-details' %}">
+                                <img src="{% static 'assets/images/blog/blog1.jpg' %}" alt="Image blog">
+                            </a>
+
+                        </div>
+                        <div class="blog-content">
+                            <div class="top-detail-info">
+                                <ul class="flex-three">
+                                    <li>
+                                        <i class="icon-user"></i>
+                                        <a href="#">Mehedii .Ha</a>
+                                    </li>
+                                    <li>
+                                        <i class="icon-25"></i>
+                                        <span class="date">Coments (03)</span>
+                                    </li>
+                                    <li>
+                                        <i class="icon-24"></i>
+                                        <span class="date">3 min Read</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            <h3 class="entry-title">
+                                <a href="{% url 'blog-details' %}">The whimsically named Egg Canvas brainch
+                                </a>
+                            </h3>
+                            <p class="description">There are many variations of passages of Lorem Ipsum
+                                available, but majority have suffered
+                                teration in some form, by injected humour, or randomised words which don't
+                                look even slight
+                                believable. If you are going to use a passage of Lorem Ipsum.
+                            </p>
+                            <div class="button-main">
+                                <a href="{% url 'blog-details' %}" class="button-link">Read More<i
+                                        class="icon-Arrow-11"></i></a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="side-blog mb-56px">
+                        <div class="blog-image">
+                            <div class="list-categories">
+                                <a href="#" class="new">24 Feb</a>
+                            </div>
+                            <a class="post-thumbnail" href="{% url 'blog-details' %}">
+                                <img src="{% static 'assets/images/blog/blog2.jpg' %}" alt="Image blog">
+                            </a>
+
+                        </div>
+                        <div class="blog-content">
+                            <div class="top-detail-info">
+                                <ul class="flex-three">
+                                    <li>
+                                        <i class="icon-user"></i>
+                                        <a href="#">Mehedii .Ha</a>
+                                    </li>
+                                    <li>
+                                        <i class="icon-25"></i>
+                                        <span class="date">Coments (03)</span>
+                                    </li>
+                                    <li>
+                                        <i class="icon-24"></i>
+                                        <span class="date">3 min Read</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            <h3 class="entry-title">
+                                <a href="{% url 'blog-details' %}">The whimsically named Egg Canvas brainch
+                                </a>
+                            </h3>
+                            <p class="description">There are many variations of passages of Lorem Ipsum
+                                available, but majority have suffered
+                                teration in some form, by injected humour, or randomised words which don't
+                                look even slight
+                                believable. If you are going to use a passage of Lorem Ipsum.
+                            </p>
+                            <div class="button-main">
+                                <a href="{% url 'blog-details' %}" class="button-link">Read More<i
+                                        class="icon-Arrow-11"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <div class="row">
+                        <div class="col-md-12 ">
+                            <ul class="tf-pagination flex-five mt-20">
+                                <li>
+                                    <a class="pages-link" href="#"> <i class="icon-29"></i></a>
+                                </li>
+                                <li>
+                                    <a class="pages-link" href="#">1</a>
+                                </li>
+                                <li class="pages-item active" aria-current="page">
+                                    <a class="pages-link" href="#">2</a>
+                                </li>
+                                <li><a class="pages-link" href="#">3</a></li>
+                                <li>
+                                    <a class="pages-link" href="#"><i class=" icon--1"></i></a>
+                                </li>
+                            </ul>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-12">
+                    <div class="side-bar-right">
+                        <div class="sidebar-widget">
+                            <div class="profile-widget center">
+                                <img src="{% static 'assets/images/avata/avt-blog.jpg' %}" alt="Image Blog"
+                                    class="avata">
+                                <div class="name">Rosalina D. Willaim</div>
+                                <span class="job">Blogger/Photographer</span>
+                                <p class="des">he whimsically named Egg Canvas is the
+                                    design director and photographer
+                                    in New York. Why the nam
+                                </p>
+                                <ul class="social">
+                                    <li>
+                                        <a href="#">
+                                            <i class="icon-icon-2"></i>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#">
+                                            <i class="icon-x"></i>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#">
+                                            <i class="icon-icon_03"></i>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#">
+                                            <i class="icon-2"></i>
+                                        </a>
+                                    </li>
+                                </ul>
+
+                            </div>
+                        </div>
+                        <div class="sidebar-widget">
+                            <h4 class="block-heading">search here</h4>
+                            <form action="https://themesflat.co/" id="search-bar-widget">
+                                <input type="text" placeholder="Search here...">
+                                <button type="button"><i class="icon-search-2"></i></button>
+                            </form>
+
+                        </div>
+                        <div class="sidebar-widget">
+                            <h4 class="block-heading">Recent News</h4>
+                            <div class="recent-post-list">
+                                <div class="list-recent flex-three">
+                                    <a href="{% url 'blog-details' %}" class="recent-image">
+                                        <img src="{% static 'assets/images/blog/re-blog1.jpg' %}" alt="Image">
+                                    </a>
+                                    <div class="recent-info">
+                                        <div class="date">
+                                            <i class="icon-4"></i>
+                                            <span>Jan 23,2022</span>
+                                        </div>
+                                        <h4 class="title">
+                                            <a href="{% url 'blog-details' %}">Budget Issues Force The Our
+                                                To
+                                                Become</a>
+                                        </h4>
+                                    </div>
+                                </div>
+                                <div class="list-recent flex-three">
+                                    <a href="{% url 'blog-details' %}" class="recent-image">
+                                        <img src="{% static 'assets/images/blog/re-blog2.jpg' %}" alt="Image">
+                                    </a>
+                                    <div class="recent-info">
+                                        <div class="date">
+                                            <i class="icon-4"></i>
+                                            <span>Jan 23,2022</span>
+                                        </div>
+                                        <h4 class="title">
+                                            <a href="{% url 'blog-details' %}">The Best Products That Shape
+                                                Fashion</a>
+                                        </h4>
+                                    </div>
+                                </div>
+                                <div class="list-recent flex-three">
+                                    <a href="{% url 'blog-details' %}" class="recent-image">
+                                        <img src="{% static 'assets/images/blog/re-blog3.jpg' %}" alt="Image">
+                                    </a>
+                                    <div class="recent-info">
+                                        <div class="date">
+                                            <i class="icon-4"></i>
+                                            <span>Jan 23,2022</span>
+                                        </div>
+                                        <h4 class="title">
+                                            <a href="{% url 'blog-details' %}">The Best Products That Shape
+                                                Fashion</a>
+                                        </h4>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="sidebar-widget">
+                            <h4 class="block-heading">Categories</h4>
+                            <ul class="category-blog">
+                                <li>
+                                    <a href="#" class="flex-two">
+                                        <span>Mobile Set</span>
+                                        <span>03</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" class="flex-two">
+                                        <span>Mobile Set</span>
+                                        <span>03</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" class="flex-two">
+                                        <span>Mobile Set</span>
+                                        <span>03</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" class="flex-two">
+                                        <span>Mobile Set</span>
+                                        <span>03</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="sidebar-widget">
+                            <h4 class="block-heading">Tags</h4>
+                            <ul class="tag">
+                                <li>
+                                    <a href="#">Tourist</a>
+                                </li>
+                                <li>
+                                    <a href="#">Traveling</a>
+                                </li>
+                                <li>
+                                    <a href="#">Cave</a>
+                                </li>
+                                <li>
+                                    <a href="#">Sky Dive</a>
+                                </li>
+                                <li>
+                                    <a href="#">Hill Climb</a>
+                                </li>
+                                <li>
+                                    <a href="#">Oppos</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="active">Landing</a>
+                                </li>
+                                <li>
+                                    <a href="#">Oppos</a>
+                                </li>
+                            </ul>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="mb--93">
+        <div class="tf-container">
+            <div class="callt-to-action flex-two">
+                <div class="callt-to-action-content flex-three">
+                    <div class="image">
+                        <img src="{% static 'assets/images/page/ready.png' %}" alt="Image">
+                    </div>
+                    <div class="content">
+                        <h2 class="title-call">Ready to adventure and enjoy natural</h2>
+                        <p class="des">Lorem ipsum dolor sit amet, consectetur notted adipisicin</p>
+                    </div>
+                </div>
+                <img src="{% static 'assets/images/page/vector4.png' %}" alt="" class="shape-ab">
+                <div class="callt-to-action-button">
+                    <a href="#" class="get-call">Let,s get started</a>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+</main>
+
+{% endblock %}
